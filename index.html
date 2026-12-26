@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a10">
+<title>Die Erbin der Lichter </title>
+<style>
+:root{--gold:#e4c47d;--cream:#f6f0e5;--muted:#c4bdaf;--bg:#070a10}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:Georgia,serif;line-height:1.65;overflow-x:hidden}
+a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between}
+header{position:fixed;z-index:30;top:0;width:100%;background:#070a10a8;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff1a}
+.brand{font: .75rem Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+nav a{text-decoration:none;margin-left:24px;font: .75rem Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:#eee7db}
+nav a:hover{color:var(--gold)}
+.hero{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;padding:90px 0 42px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:-5%;background:linear-gradient(180deg,#05070a66,#05070a35 42%,#070a10 100%),url("waldakademie.png") center 48%/cover;animation:camera 28s ease-in-out infinite alternate;transform-origin:center}
+.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 15%,#03050bb8 100%);pointer-events:none}
+@keyframes camera{0%{transform:scale(1.02) translate3d(0,0,0)}100%{transform:scale(1.2) translate3d(-1.5%,1%,0)}}
+.hero-content{position:relative;z-index:2;width:min(980px,92%)}
+.eyebrow{font: .7rem Arial,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(3rem,8vw,6.6rem);font-weight:400;line-height:.96;margin:18px 0 12px;text-shadow:0 0 34px #e4c47d60}
+.byline{font: .76rem Arial,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:#eee1c5}
+.player-shell{width:min(820px,100%);margin:30px auto 18px;padding:1px;border-radius:10px;background:linear-gradient(120deg,#88652e,#f8e3a5,#61537a,#b18a49);box-shadow:0 18px 70px #000b,0 0 34px #e4c47d30}
+video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#030408;border-radius:9px}
+.autoplay-note{font: .7rem Arial,sans-serif;color:#d4cbb9;margin-top:8px}
+.cta{display:inline-block;margin-top:15px;padding:13px 25px;background:linear-gradient(110deg,#b38a45,#f4dc9a,#bd914b);color:#17130b;text-decoration:none;font:bold .75rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;border-radius:3px;box-shadow:0 8px 30px #d8b66d24;transition:.25s}
+.cta:hover{transform:translateY(-3px);filter:brightness(1.1)}.voice-control{display:inline-flex;align-items:center;gap:8px;margin:12px auto 0;padding:10px 16px;border:1px solid #e4c47d99;border-radius:3px;background:#090d16bb;color:#f5e6bf;font:.72rem Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+section{padding:90px 0;border-top:1px solid #ffffff18}.eyebrow.center{text-align:center}h2{text-align:center;font-size:clamp(2rem,4vw,3rem);font-weight:400;color:var(--gold);margin:8px 0 25px}
+.copy{max-width:760px;text-align:center;margin:auto;color:#ddd5c8;font-size:1.08rem}
+.school{min-height:80vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:0}
+.school:before{content:"";position:absolute;inset:-6%;background:linear-gradient(90deg,#050810e8 0%,#050810a8 42%,#0508101a 100%),url("waldakademie.png") center/cover;animation:fly 34s ease-in-out infinite alternate}
+@keyframes fly{0%{transform:scale(1.08) translate3d(2%,1%,0)}50%{transform:scale(1.17) translate3d(-1%,0,0)}100%{transform:scale(1.28) translate3d(-4%,-1%,0)}}
+.school-copy{position:relative;z-index:1;max-width:510px;padding:100px 0}.school-copy h2{text-align:left}
+.school-copy p{color:#e1d9cb}.school-copy .eyebrow{text-align:left}
+.order{max-width:620px;margin:auto;padding:34px;background:linear-gradient(145deg,#171b29,#0d111a);border:1px solid #d8b66d66;border-radius:10px;box-shadow:0 25px 70px #0009}
+.price{text-align:center;color:var(--gold);font-size:2.3rem} .order p{text-align:center;color:var(--muted)}
+label{display:block;margin:15px 0 6px;font: .82rem Arial,sans-serif}input{width:100%;padding:13px;background:#070a10;color:white;border:1px solid #ffffff38;border-radius:4px}
+.consent{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font: .78rem/1.5 Arial,sans-serif;margin:17px 0}.consent input{width:auto;margin-top:4px}
+button{width:100%;border:0;cursor:pointer}.small{font: .75rem/1.5 Arial,sans-serif;color:#aaa49a!important}
+footer{text-align:center;padding:35px 0;color:#a49d90;font: .75rem Arial,sans-serif;border-top:1px solid #ffffff1c}
+.sparkle{position:fixed;z-index:10;pointer-events:none;width:3px;height:3px;border-radius:50%;background:#fff0b8;box-shadow:0 0 12px 3px #f3cf7c99;animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.08;transform:scale(.6)}50%{opacity:1;transform:scale(1.7)}}
+.reveal{opacity:0;transform:translateY(25px);transition:opacity .9s,transform .9s}.reveal.show{opacity:1;transform:none}
+@media(max-width:650px){nav{height:auto;min-height:65px;align-items:flex-start;flex-direction:column;justify-content:center;gap:7px}.links{display:flex;gap:15px}nav a{margin:0;font-size:.67rem}.hero{padding-top:120px}.school-copy{padding:80px 0}.order{padding:24px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style></head>
+<body>
+<header><div class="wrap"><nav><div class="brand">Meli Vian</div><div class="links"><a href="#geschichte">Die Geschichte</a><a href="#akademie">Die Akademie</a><a href="#bestellen">E-Book</a></div></nav></div></header>
+<div class="sparkle" style="top:18%;left:13%"></div><div class="sparkle" style="top:32%;left:82%;animation-delay:1.4s"></div><div class="sparkle" style="top:72%;left:23%;animation-delay:2.1s"></div><div class="sparkle" style="top:61%;left:91%;animation-delay:.7s"></div>
+<main>
+<section class="hero">
+<div class="hero-content">
+<div class="eyebrow">Tritt ein in eine Welt voller Geheimnisse</div>
+<h1>Die Erbin<br>der Lichter</h1><div class="byline">Ein Fantasyroman von Meli Vian</div>
+<div class="player-shell"><video id="trailer" autoplay playsinline controls preload="auto" aria-label="Trailer – Die Erbin der Lichter"><source src="trailer.mp4" type="video/mp4">Dein Browser unterstützt dieses Video nicht.</video></div>
+<div class="autoplay-note" id="autoplayNote" hidden></div><button class="voice-control" id="soundBtn" type="button" hidden>🔊 Ton</button>
+<a class="cta" href="#bestellen">Das E-Book entdecken · 4,99 €</a>
+</div></section>
+<section id="geschichte"><div class="wrap reveal"><div class="eyebrow center">Die Geschichte</div><h2>Manche Geheimnisse bleiben nicht verborgen.</h2><div class="copy">
+<p>Lia Schmidt glaubt, ihr Leben zu kennen. Doch als rätselhafte Ereignisse ihre Welt erschüttern, stößt sie auf Spuren einer Vergangenheit, die lange verborgen blieb.</p>
+<p>Zwischen einer geheimnisvollen Herkunft, unerklärlichen Kräften und Menschen, denen sie nicht sicher vertrauen kann, muss Lia herausfinden, wer sie wirklich ist – und welche Macht in ihr erwacht.</p></div></div></section>
+<section class="school" id="akademie"><div class="wrap"><div class="school-copy reveal"><div class="eyebrow">Folge dem Licht</div><h2>Ein Ort, den die Welt vergessen hat.</h2><p>Tief im Wald erhebt sich eine geheimnisvolle Akademie. Hinter ihren erleuchteten Fenstern warten alte Geheimnisse, verborgene Kräfte und Antworten, die Lia vielleicht lieber nicht gefunden hätte.</p><p><em>Bewege dich durch die Seite und entdecke die Welt von Die Erbin der Lichter.</em></p></div></div></section>
+<section id="bestellen"><div class="wrap reveal"><div class="eyebrow center">Deine Reise beginnt hier</div><h2>Die Erbin der Lichter</h2><div class="order"><div class="price">4,99 €</div><p>PDF-E-Book. Nach deiner Bestellanfrage erhältst du per E-Mail die Zahlungsinformationen. Nach Zahlungseingang sende ich dir das E-Book persönlich zu.</p>
+<form action="https://formsubmit.co/melika.al@gmx.de" method="POST"><input type="hidden" name="_subject" value="Neue Buchbestellung – Die Erbin der Lichter"><input type="hidden" name="_captcha" value="true"><input type="hidden" name="_template" value="table"><input type="hidden" name="Buch" value="Die Erbin der Lichter – PDF-E-Book"><input type="hidden" name="Preis" value="4,99 EUR">
+<label for="name">Name</label><input id="name" name="Name" autocomplete="name" required><label for="email">E-Mail-Adresse</label><input id="email" name="E-Mail" type="email" autocomplete="email" required>
+<label class="consent"><input type="checkbox" required><span>Ich stimme zu, dass meine Angaben zur Bearbeitung meiner Bestellanfrage verwendet werden. Bitte lies vor dem Livegang die Datenschutzhinweise.</span></label><button class="cta" type="submit">Bestellanfrage senden · 4,99 €</button></form>
+<p class="small">Die Bestellung wird manuell bearbeitet. Es erfolgt keine automatische Zahlung und kein automatischer Download.</p></div></div></section>
+</main><footer>© Meli Vian · Die Erbin der Lichter<br><br>Impressum · Datenschutz – bitte vor Veröffentlichung vollständig ergänzen.</footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const v=document.getElementById('trailer');
+const soundBtn=document.getElementById('soundBtn');
+const autoplayNote=document.getElementById('autoplayNote');
+
+// Versuche, den Originalton des hochgeladenen Trailers automatisch abzuspielen.
+// Browser können Autoplay mit Ton aus Sicherheitsgründen ablehnen.
+async function startTrailerWithSound(){
+  v.muted=false;
+  v.volume=1;
+  try {
+    await v.play();
+    soundBtn.hidden=true;
+    autoplayNote.textContent="";
+  } catch (err) {
+    soundBtn.hidden=false;
+    autoplayNote.textContent="";
+  }
+}
+soundBtn.addEventListener('click', async () => {
+  v.muted=false;
+  v.volume=1;
+  try {
+    await v.play();
+    soundBtn.hidden=true;
+    autoplayNote.textContent="";
+  } catch (err) {
+    autoplayNote.textContent="Bitte nutze die Wiedergabetaste im Video.";
+  }
+});
+window.addEventListener('load', () => {
+  startTrailerWithSound();
+});
+</script></body></html>
